@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: violet;
+    display: flex;
+    justify-content: center;
+    
+
+}
+#container{
+    margin: 30px;
+    padding: 20px;
+    max-width: 400px;
+    border-radius: 20px;
+    text-align: center;
+    background-color: white;
+    color: black;
+}
+h1{
+    margin: 10px;
+}
+.summary{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+input,select,button{
+    width: 100%;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: 10px;
+    text-align: center;
+}
+button{
+    background-color:greenyellow;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.income-item {
+    color: green;
+}
+
+.expense-item {
+    color: red;
+}
+
+.btn{
+    display: flex;
+    justify-content: space-between;
+}
+#darktoggle{
+    color: white;
+    background-color: black;
+    border-radius: 10px;
+}
+#resetbtn{
+    color: black;
+    background-color:wheat;
+    border-radius: 10px;
+}
+.dark #container {
+    background-color:violet;
+    color: white;
+}
+.dark  {
+    background: #333;
+}
+.dark #chart {
+    background-color:violet;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+}
+
+
+.filters {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
+.filters select,
+.filters input,
+.filters button {
+    width: 150px;
+    padding: 10px;
+}
+.filters button{
+    background-color:violet;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px 0;
+    padding: 5px;
+    border-bottom: 1px solid #ddd;
+    flex-wrap: wrap;
+}
+#list h4{
+    flex: 1;                 
+    margin: 10px;
+    font-size: 18px;
+    word-break: break-word;
+    
+}
+#list li button {
+    width: auto;
+    padding: 5px;
+    margin-top: 25px;
+    margin-left: 5px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+.edit{
+    background-color: yellowgreen;
+}
+.del{
+    background-color: red;
+}
+#chart{
+    position: fixed;
+    top: 200px;
+    right: 20px;
+    max-width: 400px;
+    max-height: 400px;
+    border-radius: 50PX;
+}

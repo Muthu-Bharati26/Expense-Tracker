@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container" >
+        <h1>Expense Tracker</h1>
+        <div class="btn">
+            <button id="darktoggle">🌙 Dark Mode</button>
+            <button id="resetbtn">🔄 Reset</button>
+         </div>
+        <h2>Balance:₹ <span id="balance"></span></h2>
+        <div class="summary">
+            <h3>Income:₹ <span id="income"></span></h3>
+            <h3>Expense:₹ <span id="expense"></span></h3>
+        </div>
+         <h3>Add Transaction</h3>
+
+        <input type="text" id="desc" placeholder="Enter description">
+        <input type="number" id="amount" placeholder="Enter amount">
+
+        <select id="type">
+            <option  style="display: none;" value="">---Select---</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+
+        <button id="addBtn">Add</button>
+        <div class="filters">
+            <select id="filtertype">
+                <option value="all">All</option>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+            <input type="month" id="monthfilter">
+
+            <button id="exportbtn">📤 Export CSV</button>
+        </div>
+
+
+        <h2>Transaction List</h2>
+        <ul id="list">
+            
+        </ul>
+
+    </div>
+    <canvas id="chart"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
